@@ -1,4 +1,4 @@
-- name: install redis component 
+- name: install redis component  
   hosts: redis 
   become: yes
   tasks:
